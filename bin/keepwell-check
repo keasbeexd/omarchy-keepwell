@@ -687,7 +687,8 @@ def probe_disk():
 
 
 # Telemetry, analytics and crash-report hosts worth sinking in /etc/hosts.
-# The list is adapted from omarchy-black-ops by brightwalker25 (MIT).
+# The list is adapted from omarchy-black-ops by brightwalker25 (MIT, notice in
+# licenses/omarchy-black-ops.txt).
 TELEMETRY_HOSTS = (
     "http-intake.logs.us5.datadoghq.com", "o1158394.ingest.us.sentry.io",
     "o33249.ingest.us.sentry.io", "telemetry.1passwordservices.com",
