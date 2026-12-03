@@ -647,9 +647,12 @@ moved to the Trash stay there until you empty it.
 The list of telemetry hosts, the set of Chromium privacy policies and the
 network privacy settings are adapted from
 [omarchy-black-ops](https://github.com/brightwalker25/omarchy-black-ops) by
-brightwalker25 (MIT). Where Black Ops has applied a setting, Keepwell shows it
-as "managed by Black Ops" and never changes it.
+brightwalker25 (MIT; its notice is in
+[licenses/omarchy-black-ops.txt](licenses/omarchy-black-ops.txt)). Where Black
+Ops has applied a setting, Keepwell shows it as "managed by Black Ops" and
+never changes it.
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE).
+AGPL-3.0-or-later, Copyright (c) 2026 Marc @keasbeexd; see [LICENSE](LICENSE).
+Versions up to 1.4.0 were released under MIT.
