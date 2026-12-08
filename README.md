@@ -1,5 +1,8 @@
 # Keepwell
 
+> [!IMPORTANT]
+> **Archived.** I've moved from Omarchy to NixOS, so Keepwell is no longer maintained: no new releases, fixes (security fixes included) or support. The code stays here for anyone who wants to fork it.
+
 [![Support on Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/keasbeexd) [![Sponsor on GitHub](https://img.shields.io/badge/Sponsor_on-GitHub-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/keasbeexd)
 
 Security, privacy and system care for Omarchy, in one window and in plain
